@@ -30,4 +30,4 @@ Structured summaries, key empirical findings, and BibTeX citations for peer-revi
   pages = {142989},
   year = {2026},
   doi = {10.1016/j.energy.2026.142989}
-}
+}```
