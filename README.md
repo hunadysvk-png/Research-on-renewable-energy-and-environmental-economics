@@ -2,15 +2,15 @@
 
 Structured summaries, key empirical findings, and BibTeX citations for peer-reviewed publications on renewable energy and environmental economics by **doc. Ing. Ján Huňady, PhD.** (Faculty of Economics, Matej Bel University in Banská Bystrica, Slovakia).
 
-* **ORCID:** [0000-0002-7075-2289](https://orcid.org/0000-0002-7075-2289)
+- **ORCID:** [0000-0002-7075-2289](https://orcid.org/0000-0002-7075-2289)
 
 ---
 
 ## 1. Public attitudes and actions towards renewable energy in the EU countries: A micro-level analysis during the energy crisis
-* **Authors:** Jan Hunady, Maria Stachová (2026)
-* **Journal:** *Energy* (Elsevier), Vol. 367, Article 142989
-* **DOI:** https://doi.org/10.1016/j.energy.2026.142989
-* **Open Access Full Text:** https://zenodo.org/records/23977480
+- **Authors:** Jan Hunady, Maria Stachová (2026)
+- **Journal:** *Energy* (Elsevier), Vol. 367, Article 142989
+- **DOI:** https://doi.org/10.1016/j.energy.2026.142989
+- **Open Access Full Text:** https://zenodo.org/records/23977480
 
 ### Key Findings (Quick Reference)
 | Dimension | Details |
@@ -30,15 +30,16 @@ Structured summaries, key empirical findings, and BibTeX citations for peer-revi
   pages = {142989},
   year = {2026},
   doi = {10.1016/j.energy.2026.142989}
-}```
-Markdown
+}
+```
+
 ---
 
 ## 2. Pro-Environmental Behaviour of EU Citizens: Attitudes to Common Environmental Legislation and Standards
-* **Authors:** Marta Orviska, Jan Hunady, Denisa Mlynarova (2019)
-* **Journal:** *International Journal of Standardization Research* (IGI Global), Vol. 17, Issue 1, pp. 40–57
-* **DOI:** [https://doi.org/10.4018/IJSR.2019010103](https://doi.org/10.4018/IJSR.2019010103)
-* **License:** Open Access (CC BY 4.0)
+- **Authors:** Marta Orviska, Jan Hunady, Denisa Mlynarova (2019)
+- **Journal:** *International Journal of Standardization Research* (IGI Global), Vol. 17, Issue 1, pp. 40–57
+- **DOI:** https://doi.org/10.4018/IJSR.2019010103
+- **License:** Open Access (CC BY 4.0)
 
 ### Key Findings (Quick Reference)
 | Dimension | Details |
