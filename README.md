@@ -31,3 +31,33 @@ Structured summaries, key empirical findings, and BibTeX citations for peer-revi
   year = {2026},
   doi = {10.1016/j.energy.2026.142989}
 }```
+Markdown
+---
+
+## 2. Pro-Environmental Behaviour of EU Citizens: Attitudes to Common Environmental Legislation and Standards
+* **Authors:** Marta Orviska, Jan Hunady, Denisa Mlynarova (2019)
+* **Journal:** *International Journal of Standardization Research* (IGI Global), Vol. 17, Issue 1, pp. 40–57
+* **DOI:** [https://doi.org/10.4018/IJSR.2019010103](https://doi.org/10.4018/IJSR.2019010103)
+* **License:** Open Access (CC BY 4.0)
+
+### Key Findings (Quick Reference)
+| Dimension | Details |
+| :--- | :--- |
+| **Research Objective** | Identify socio-economic, demographic, and political factors correlated with EU citizens' daily pro-environmental behaviour, examine how this behaviour relates to public support for common EU environmental legislation and EU assistance to non-EU countries in improving environmental standards, and map European environmental standardization. |
+| **Data & Sample** | Individual-level microdata from **Special Eurobarometer Survey 468** (September 23 – October 2, 2017; **27,881** face-to-face interviews across EU Member States). Final estimation samples: **N = 20,512** (pro-environmental behaviour regression), **N = 19,761** (support for EU environmental legislation), and **N = 19,779** (support for EU assisting non-EU countries with environmental standards). Complemented by a mapping of CEN (733 EN standards, including 194 EN ISO), CENELEC, ETSI, and ISO environmental standards aligned with 7 UN SDGs. |
+| **Methodology** | **Factor Analysis** on 12 daily pro-environmental actions (overall $\text{KMO} = 0.7453$, extracting 1 latent factor with Eigenvalue $= 1.5442$), **Harman's single-factor test** for common method variance (38.1% variance, below the 50% threshold), **Tetrachoric pair correlation analysis**, **OLS linear regression** ($R^2 = 0.20$), and **Ordered Logistic Regression** with heteroscedasticity-corrected standard errors and EU country fixed effects. |
+| **Main Findings** | 1. **Pro-Environmental Behaviour & Policy Support:** All 12 daily eco-friendly activities correlate positively and significantly ($p < 0.01$) with supporting both EU environmental legislation (strongest for reducing water consumption $\rho = 0.119$ and eco-friendly travelling $\rho = 0.100$) and EU assistance for non-EU standards (strongest for buying eco-labelled products $\rho = 0.159$ and avoiding over-packaged goods $\rho = 0.146$); both policy attitudes correlate strongly with each other ($\rho = 0.605, p < 0.01$). In ordered logit models, the pro-environmental behaviour factor is strongly linked to support for EU environmental legislation ($\beta = 0.2972, z = 15.00, p < 0.01$) and assisting non-EU countries ($\beta = 0.3533, z = 17.80, p < 0.01$). <br> 2. **Determinants of Pro-Environmental Behaviour:** Women act significantly more pro-environmentally than men (Men $\beta = -0.1591, p < 0.01$). Both age ($\beta = 0.0186$, $\text{Age}^2 = -0.00019, p < 0.01$) and education age ($\beta = 0.0313$, $\text{Education age}^2 = -0.00028, p < 0.01$) follow inverted U-shaped patterns. Higher political interest ($\beta = 0.1088, p < 0.01$), left-wing orientation ($\beta = 0.0565, p < 0.01$), opinion leadership ($\beta = 0.0454, p < 0.01$), managerial status ($\beta = 0.0626, p < 0.01$), self-employment ($\beta = 0.045, p < 0.05$), city residency ($\beta = 0.0676, p < 0.01$), and life satisfaction ($\beta = 0.092, p < 0.01$) are positively associated with eco-friendly behaviour, whereas financial difficulties paying bills show a significant negative correlation ($p < 0.01$). <br> 3. **Drivers of Support for Legislation & Standards:** Support for EU environmental legislation and helping non-EU countries improve environmental standards is significantly higher among politically interested citizens ($\beta = 0.1962$ and $0.2077, p < 0.01$), left-wing respondents ($\beta = 0.169$ and $0.1364, p < 0.01$), managers ($\beta = 0.119, p < 0.01$; $\beta = 0.0828, p < 0.1$), and higher-educated respondents. Conversely, difficulties paying bills are negatively correlated with support for both EU legislation and non-EU standards assistance ($\beta = -0.1131, p < 0.01$ for non-EU assistance). Results reflect cross-sectional associations rather than strict causality. |
+
+### BibTeX Citation
+```bibtex
+@article{orviska2019proenvironmental,
+  author = {Orviska, Marta and Hunady, Jan and Mlynarova, Denisa},
+  title = {Pro-Environmental Behaviour of EU Citizens: Attitudes to Common Environmental Legislation and Standards},
+  journal = {International Journal of Standardization Research},
+  volume = {17},
+  number = {1},
+  pages = {40--57},
+  year = {2019},
+  doi = {10.4018/IJSR.2019010103}
+}
+```
